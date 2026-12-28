@@ -56,7 +56,21 @@
         "https://www.gamt.com.pe/"
       ]
     ],
-    "visual": "calendar"
+    "visual": "calendar",
+    "screenshots": [
+      {
+        "src": "assets/capturas/laboratorios-calendario.webp",
+        "alt": "Calendario de reservas de laboratorios"
+      },
+      {
+        "src": "assets/capturas/laboratorios-solicitudes.webp",
+        "alt": "Panel de solicitudes de laboratorios"
+      },
+      {
+        "src": "assets/capturas/laboratorios-revision.webp",
+        "alt": "Revisión de una solicitud y sus adjuntos"
+      }
+    ]
   },
   {
     "id": "fatiga",
@@ -90,7 +104,21 @@
         "https://www.gamt.com.pe/"
       ]
     ],
-    "visual": "phone"
+    "visual": "phone",
+    "screenshots": [
+      {
+        "src": "assets/capturas/fatiga-pruebas.webp",
+        "alt": "Selección de pruebas de atención"
+      },
+      {
+        "src": "assets/capturas/fatiga-pvt.webp",
+        "alt": "Señal de respuesta en la prueba PVT"
+      },
+      {
+        "src": "assets/capturas/fatiga-historial.webp",
+        "alt": "Historial de pruebas completadas"
+      }
+    ]
   },
   {
     "id": "web-montessori",
@@ -117,7 +145,17 @@
         "https://instituto.ismontessori.edu.pe/"
       ]
     ],
-    "visual": "web"
+    "visual": "web",
+    "screenshots": [
+      {
+        "src": "assets/capturas/web-montessori-escritorio.png",
+        "alt": "Sitio público de Montessori en escritorio"
+      },
+      {
+        "src": "assets/capturas/web-montessori-movil.png",
+        "alt": "Sitio público de Montessori en celular"
+      }
+    ]
   },
   {
     "id": "web-gamt",
@@ -145,6 +183,16 @@
         "https://www.gamt.com.pe/"
       ]
     ],
-    "visual": "site"
+    "visual": "site",
+    "screenshots": [
+      {
+        "src": "assets/capturas/web-gamt-escritorio.png",
+        "alt": "Página pública de GAMT en escritorio"
+      },
+      {
+        "src": "assets/capturas/web-gamt-movil.png",
+        "alt": "Página pública de GAMT en celular"
+      }
+    ]
   }
 ]

@@ -61,3 +61,10 @@ La sección de contacto deja indicado el espacio pendiente para ese enlace. El t
 Para cambios rápidos, modifica `index.html` y las fichas correspondientes en `proyectos/`. `proyectos.json` es una copia descriptiva; la web no lo consulta en tiempo de ejecución. Actualiza la copia del CV cuando cambien tus fechas o documentación.
 
 El CV refleja prácticas iniciadas en septiembre de 2026, finalización prevista a comienzos de enero de 2027 y constancias en trámite, según la última información proporcionada. Comprueba estos estados antes de publicar.
+
+
+## Capturas de los proyectos
+
+Se incluyen 10 capturas en `assets/capturas/`: laboratorios (3), Control de Fatiga (3), web de Montessori (2) y web de GAMT (2). Las fuentes se registran en `assets/capturas/fuentes.json`. Las imágenes se abren al pulsarlas y se cierran con el botón Cerrar o Escape. No se incluyen capturas de Jira GAMT ni del entorno privado de Help Desk Montessori.
+
+Las capturas se muestran en un solo cuadro por proyecto. Cambian automáticamente cada 2 segundos, con controles anterior/siguiente y pausa. El cambio se pausa al pasar el cursor, enfocar los controles o ampliar una imagen; respeta la preferencia de movimiento reducido.
