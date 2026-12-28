@@ -1,0 +1,150 @@
+[
+  {
+    "id": "help-desk",
+    "category": "soporte",
+    "kind": "Soporte TI",
+    "title": "Help Desk para el Instituto María Montessori",
+    "short": "Configuré una mesa de ayuda para ordenar las solicitudes de soporte y seguir su atención.",
+    "client": "Instituto María Montessori, a través de GAMT",
+    "stack": [
+      "Jira Service Management",
+      "Flujos de trabajo",
+      "Automatizaciones",
+      "SLA"
+    ],
+    "problem": "Necesitaba organizar las incidencias de TI por sede, aula y categoría, y facilitar el seguimiento de cada solicitud.",
+    "contribution": [
+      "Configuré formularios y campos personalizados para registrar sede, aula y categoría de incidencia.",
+      "Configuré flujos de trabajo y automatizaciones para el proceso de soporte.",
+      "Organicé colas de atención, seguimiento de tiempos de resolución (SLA) y un panel de métricas."
+    ],
+    "validation": "Dejé configurados los formularios, flujos, colas de atención y seguimiento de SLA. Reuní la información de atención en un panel de métricas.",
+    "evidence": "",
+    "links": [],
+    "visual": "desk"
+  },
+  {
+    "id": "laboratorios",
+    "category": "software",
+    "kind": "Sistema web y automatización",
+    "title": "Reservas de laboratorios de cómputo",
+    "short": "Participé en un sistema para consultar disponibilidad, solicitar laboratorios y gestionar horarios.",
+    "client": "Instituto María Montessori, a través de GAMT",
+    "stack": [
+      "Angular",
+      "Node.js",
+      "MariaDB",
+      "Python",
+      "Make",
+      "Gmail API"
+    ],
+    "problem": "Necesitaba coordinar clases y reservas de laboratorios, revisar solicitudes y detectar cruces de horarios.",
+    "contribution": [
+      "Participé en el desarrollo del portal docente, el panel administrativo y la API de reservas.",
+      "Implementé reglas de horarios, reprogramaciones, exportación a PDF e integración de correos con Gmail API.",
+      "Integré Make, Google Sheets y extracción PDF/OCR con Python para apoyar la revisión de horarios adjuntos. La automatización forma parte del sistema de reservas."
+    ],
+    "validation": "Probé tres escenarios en una base de prueba: cobertura completa, horario con receso y PDF escaneado. Comprobé los estados esperados: aprobado, pendiente de revisión y aprobado. La automatización se mantuvo dentro del sistema de laboratorios.",
+    "evidence": "Enlazo la demo y las capturas publicadas por GAMT para mostrar el recorrido de la interfaz.",
+    "links": [
+      [
+        "Abrir demo de horarios",
+        "https://www.gamt.com.pe/demo-horarios/"
+      ],
+      [
+        "Ver proyecto en GAMT",
+        "https://www.gamt.com.pe/"
+      ]
+    ],
+    "visual": "calendar"
+  },
+  {
+    "id": "fatiga",
+    "category": "software",
+    "kind": "Aplicación Android",
+    "title": "AppControlFatiga",
+    "short": "Participé en una aplicación Android para registrar pruebas de atención y consultar resultados sin conexión.",
+    "client": "Proyecto desarrollado durante mis prácticas en GAMT",
+    "stack": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Room",
+      "SQLCipher",
+      "Excel"
+    ],
+    "problem": "Necesitaba registrar conductores, sesiones y resultados en Android, incluso cuando el equipo no tuviera conexión.",
+    "contribution": [
+      "Participé en el desarrollo del registro de conductores y de los recorridos de las pruebas PVT y OSLER.",
+      "Implementé historial, persistencia local cifrada y exportación de resultados a Excel.",
+      "Comprobé el manejo de interrupciones y la conservación del historial para evitar registros de pruebas incompletas."
+    ],
+    "validation": "Probé el funcionamiento sin conexión, la persistencia y las interrupciones en un emulador. Comprobé que las sesiones interrumpidas no se guardaran como resultados completos. Estas pruebas fueron técnicas, no clínicas.",
+    "evidence": "Enlazo la demo web y las capturas de GAMT. La demo permite explorar el recorrido; las comprobaciones de almacenamiento las realicé en Android.",
+    "links": [
+      [
+        "Abrir demo de Control de Fatiga",
+        "https://www.gamt.com.pe/demo-fatiga/"
+      ],
+      [
+        "Ver capturas en GAMT",
+        "https://www.gamt.com.pe/"
+      ]
+    ],
+    "visual": "phone"
+  },
+  {
+    "id": "web-montessori",
+    "category": "web",
+    "kind": "Mejora web",
+    "title": "Sitio institucional de María Montessori",
+    "short": "Revisé la navegación y preparé propuestas visuales para el sitio institucional.",
+    "client": "Instituto María Montessori, a través de GAMT",
+    "stack": [
+      "WordPress",
+      "Diseño de interfaz",
+      "Navegación"
+    ],
+    "problem": "Buscaba mejorar la presentación visual de la página respetando la identidad del instituto y su banner.",
+    "contribution": [
+      "Participé en la revisión visual del sitio en WordPress.",
+      "Trabajé en propuestas de presentación del menú de navegación y del banner institucional."
+    ],
+    "validation": "Preparé propuestas para la presentación del menú y del banner institucional. Mi aporte documentado se centra en esa revisión visual.",
+    "evidence": "",
+    "links": [
+      [
+        "Visitar sitio de María Montessori",
+        "https://instituto.ismontessori.edu.pe/"
+      ]
+    ],
+    "visual": "web"
+  },
+  {
+    "id": "web-gamt",
+    "category": "web",
+    "kind": "Sitio corporativo",
+    "title": "La web de GAMT y sus demos",
+    "short": "Desarrollé interfaces para presentar los servicios y proyectos de GAMT, con demos y guías de uso.",
+    "client": "GAMT",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "problem": "Necesitaba presentar los servicios y proyectos de GAMT en una web que se pudiera explorar desde una PC o un celular.",
+    "contribution": [
+      "Desarrollé interfaces para servicios, portafolio y presentación de proyectos con HTML, CSS y JavaScript.",
+      "Incorporé demos de reservas y Control de Fatiga, con guías de uso por función.",
+      "Apoyé la publicación del sitio."
+    ],
+    "validation": "Incorporé el portafolio, las demos de horarios y Control de Fatiga y sus recorridos guiados. Apoyé la publicación de la web que se puede visitar desde esta ficha.",
+    "evidence": "Enlazo el sitio público de GAMT para mostrar el resultado visible del trabajo.",
+    "links": [
+      [
+        "Visitar la web de GAMT",
+        "https://www.gamt.com.pe/"
+      ]
+    ],
+    "visual": "site"
+  }
+]

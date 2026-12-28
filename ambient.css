@@ -1,0 +1,22 @@
+/* Decorative network traffic; no pointer capture or layout changes. */
+#inicio,#proyectos,#sobre-mi,#habilidades,#contacto{position:relative;isolation:isolate}
+.ambient-network{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;user-select:none;border-radius:inherit;opacity:1;mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.42) 26%,rgba(0,0,0,.3) 63%,#000)}
+.ambient-network svg{display:block;width:100%;height:100%;max-width:none;min-height:100%;stroke-linecap:round;stroke-linejoin:round;overflow:hidden}
+.ambient-tracks{stroke:#6389c6;stroke-width:1.1;opacity:.4}
+.ambient-tracks path:nth-child(3n){stroke:#a18ad8}
+.ambient-signals{stroke:#92bdff;stroke-width:2.2;opacity:.95;filter:drop-shadow(0 0 3px #527ff078)}
+.ambient-signals path{stroke-dasharray:28 190;stroke-dashoffset:0;animation:network-traffic var(--duration,15s) linear infinite;animation-delay:var(--delay,0s)}
+.ambient-signals path:nth-child(2n){stroke:#b59aef;animation-direction:reverse}
+.ambient-signals path:nth-child(3n){stroke:#70bcf4;stroke-dasharray:16 202}
+.ambient-nodes{stroke:#a6c7fc;stroke-width:1.2;fill:#27487a;opacity:.85}
+.ambient-nodes circle{animation:node-signal 5s ease-in-out infinite;animation-delay:var(--delay,0s);transform-box:fill-box;transform-origin:center}
+.ambient-nodes circle:nth-child(3n){fill:#624982;stroke:#c4acef}
+#proyectos .ambient-network{opacity:.72;mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.12) 27%,rgba(0,0,0,.12) 73%,#000)}
+#sobre-mi .ambient-network{opacity:.7;mask-image:linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.15) 50%,#000)}
+#habilidades .ambient-network{opacity:.8;mask-image:linear-gradient(0deg,#000,rgba(0,0,0,.25) 45%,#000)}
+#contacto .ambient-network{opacity:.85;transform:scaleX(-1);mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.3) 75%)}
+@keyframes network-traffic{to{stroke-dashoffset:-654}}
+@keyframes node-signal{0%,100%{opacity:.45}50%{opacity:1}}
+@media(max-width:700px){.ambient-network{opacity:.9;mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.42) 78%)}.ambient-network svg{width:150%;max-width:none;transform:translateX(-14%)}.ambient-signals{stroke-width:1.8}.ambient-signals path{animation-duration:18s}.ambient-signals path:nth-child(n+9){display:none}.ambient-nodes circle:nth-child(n+17){display:none}#proyectos .ambient-network,#habilidades .ambient-network{opacity:.65}#sobre-mi .ambient-network{opacity:.5}}
+@media(prefers-reduced-motion:reduce){.ambient-signals path,.ambient-nodes circle{animation:none}.ambient-signals path{stroke-dasharray:none;opacity:.14}.ambient-network{opacity:.45}}
+@media print{.ambient-network{display:none}}
