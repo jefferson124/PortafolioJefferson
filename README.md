@@ -54,7 +54,7 @@ El sitio está preparado para GitHub Pages, Cloudflare Pages o cualquier alojami
 Para GitHub Pages puedes crear un repositorio **nuevo** de portafolio, subir únicamente esta carpeta y seleccionar la rama y carpeta de publicación desde Settings → Pages. No necesitas cambiar la visibilidad de los repositorios privados de tus proyectos. Revisa las opciones vigentes del alojamiento al publicarlo.
 
 El perfil enlazado es `https://github.com/jefferson124`, proporcionado por el titular. LinkedIn no se incluye porque aún no se proporcionó su URL.
-La sección de contacto deja indicado el espacio pendiente para ese enlace. El texto del portafolio utiliza la presentación «egresado de la UTP» solicitada en la última revisión; el PDF del CV se conserva como archivo independiente.
+La sección de contacto deja indicado el espacio pendiente para ese enlace. El texto del portafolio utiliza la presentación «egresado de Ingeniería de Sistemas» solicitada en la última revisión; el PDF del CV se conserva como archivo independiente.
 
 ## Editar
 
